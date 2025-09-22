@@ -1,6 +1,6 @@
 # 7 Days of Code - Python Pandas
 
-Este repositório contém o resultado do meu envolvimento no desafio 7 Days of Code promovido pela \[\*Alura\*](https://www.alura.com.br/?srsltid=AfmBOorKfc6US2sT4V0qlHrelpQEf9QKxVNFX1HSsN6nCkABwja41CUA), com foco na biblioteca Pandas em Python. O desafio foi conduzido por Francisco Foz, bibliotecário e analista de dados, e teve como objetivo explorar os dados de empréstimos dos acervos do sistema de bibliotecas da UFRN.
+Este repositório contém o resultado do meu envolvimento no desafio 7 Days of Code promovido pela [*Alura*](https://www.alura.com.br/?srsltid=AfmBOorKfc6US2sT4V0qlHrelpQEf9QKxVNFX1HSsN6nCkABwja41CUA), com foco na biblioteca Pandas em Python. O desafio foi conduzido por Francisco Foz, bibliotecário e analista de dados, e teve como objetivo explorar os dados de empréstimos dos acervos do sistema de bibliotecas da UFRN.
 
 ---
 
